@@ -1,0 +1,1158 @@
+origin_iso3,asylum_iso3,asylum_name,year,refugees,asylum_seekers,idps,stateless,origin_country_name,origin_subregion,asylum_region
+BEN,DZA,Algeria,2022,0,136,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,AUT,Austria,2022,5,6,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,BEL,Belgium,2022,33,100,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,BRA,Brazil,2022,5,221,0,0,Benin,Sub-Saharan Africa,Americas
+BEN,CAN,Canada,2022,50,66,0,0,Benin,Sub-Saharan Africa,Americas
+BEN,TCD,Chad,2022,0,5,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,FRA,France,2022,261,162,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,GBR,United Kingdom of Great Britain and Northern Ireland,2022,11,34,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,DEU,Germany,2022,101,150,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,GHA,Ghana,2022,13,0,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,GRC,Greece,2022,0,5,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,CIV,Cote d'Ivoire,2022,0,5,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,IRL,Ireland,2022,0,5,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,ISR,Israel,2022,0,5,0,0,Benin,Sub-Saharan Africa,Asia
+BEN,ITA,Italy,2022,165,61,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,MRT,Mauritania,2022,0,10,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,MEX,Mexico,2022,5,31,0,0,Benin,Sub-Saharan Africa,Americas
+BEN,MAR,Morocco,2022,0,7,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,NLD,Netherlands (Kingdom of the),2022,0,11,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,NER,Niger,2022,0,5,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,NGA,Nigeria,2022,5,0,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,PRT,Portugal,2022,5,0,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,ZAF,South Africa,2022,5,10,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,ESP,Spain,2022,0,10,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,SWE,Sweden,2022,10,0,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,CHE,Switzerland,2022,24,6,0,0,Benin,Sub-Saharan Africa,Europe
+BEN,TGO,Togo,2022,37,12,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,TUN,Tunisia,2022,0,10,0,0,Benin,Sub-Saharan Africa,Africa
+BEN,USA,United States of America,2022,76,334,0,0,Benin,Sub-Saharan Africa,Americas
+BDI,AGO,Angola,2022,17,97,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,EGY,Egypt,2022,56,68,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,ARG,Argentina,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Americas
+BDI,AUS,Australia,2022,53,29,0,0,Burundi,Sub-Saharan Africa,Oceania
+BDI,AUT,Austria,2022,18,61,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,BDI,Burundi,2022,0,0,8495,0,Burundi,Sub-Saharan Africa,Africa
+BDI,BEL,Belgium,2022,2156,2545,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,BEN,Benin,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,BFA,Burkina Faso,2022,20,5,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,BWA,Botswana,2022,48,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,BRA,Brazil,2022,48,20,0,0,Burundi,Sub-Saharan Africa,Americas
+BDI,BIH,Bosnia and Herzegovina,2022,0,5,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,CAN,Canada,2022,740,387,0,0,Burundi,Sub-Saharan Africa,Americas
+BDI,CAF,Central African Rep.,2022,24,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,TCD,Chad,2022,6,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,CMR,Cameroon,2022,55,21,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,COG,Congo,2022,78,8,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,COD,Dem. Rep. of the Congo,2022,43623,1496,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,CRI,Costa Rica,2022,9,0,0,0,Burundi,Sub-Saharan Africa,Americas
+BDI,CYP,Cyprus,2022,0,59,0,0,Burundi,Sub-Saharan Africa,Asia
+BDI,CZE,Czechia,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,DNK,Denmark,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,ETH,Ethiopia,2022,64,67,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,FIN,Finland,2022,7,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,FRA,France,2022,2073,235,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,GAB,Gabon,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,GBR,United Kingdom of Great Britain and Northern Ireland,2022,54,27,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,DEU,Germany,2022,104,544,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,GHA,Ghana,2022,14,15,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,GRC,Greece,2022,84,8,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,GIN,Guinea,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,HKG,"China, Hong Kong SAR",2022,9,0,0,0,Burundi,Sub-Saharan Africa,Asia
+BDI,HRV,Croatia,2022,0,157,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,CIV,Cote d'Ivoire,2022,34,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,IND,India,2022,0,5,0,0,Burundi,Sub-Saharan Africa,Asia
+BDI,IRL,Ireland,2022,26,12,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,ITA,Italy,2022,6,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,JPN,Japan,2022,9,0,0,0,Burundi,Sub-Saharan Africa,Asia
+BDI,KEN,Kenya,2022,8159,16432,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,KOR,Rep. of Korea,2022,49,40,0,0,Burundi,Sub-Saharan Africa,Asia
+BDI,LUX,Luxembourg,2022,5,20,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,MLI,Mali,2022,17,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,MWI,Malawi,2022,6573,6632,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,MAR,Morocco,2022,9,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,MOZ,Mozambique,2022,946,8969,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,NAM,Namibia,2022,359,125,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,NLD,Netherlands (Kingdom of the),2022,242,23,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,NGA,Nigeria,2022,0,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,NOR,Norway,2022,31,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,PHL,Philippines,2022,13,0,0,0,Burundi,Sub-Saharan Africa,Asia
+BDI,ROU,Romania,2022,6,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,ZAF,South Africa,2022,2360,4210,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,RWA,Rwanda,2022,48367,53,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,SEN,Senegal,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,ESP,Spain,2022,10,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,9,46,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,SSD,South Sudan,2022,301,583,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,SDN,Sudan,2022,12,9,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,SVK,Slovakia,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,SVN,Slovenia,2022,0,106,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,SWZ,Eswatini,2022,187,100,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,SWE,Sweden,2022,223,30,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,CHE,Switzerland,2022,196,1068,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,TZA,United Rep. of Tanzania,2022,155307,8976,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,TGO,Togo,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,TUN,Tunisia,2022,8,0,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,UGA,Uganda,2022,39104,1529,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,UKR,Ukraine,2022,5,0,0,0,Burundi,Sub-Saharan Africa,Europe
+BDI,USA,United States of America,2022,782,830,0,0,Burundi,Sub-Saharan Africa,Americas
+BDI,ZMB,Zambia,2022,7230,543,0,0,Burundi,Sub-Saharan Africa,Africa
+BDI,ZWE,Zimbabwe,2022,712,204,0,0,Burundi,Sub-Saharan Africa,Africa
+CMR,DZA,Algeria,2022,135,593,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,EGY,Egypt,2022,20,34,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,ARG,Argentina,2022,11,38,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,AUS,Australia,2022,40,50,0,0,Cameroon,Sub-Saharan Africa,Oceania
+CMR,AUT,Austria,2022,193,73,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,BEL,Belgium,2022,611,1095,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,BEN,Benin,2022,119,83,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,BHS,Bahamas,2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,BLR,Belarus,2022,0,5,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,BRA,Brazil,2022,111,609,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,BGR,Bulgaria,2022,0,5,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,CAN,Canada,2022,631,573,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,CAF,Central African Rep.,2022,69,20,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,TCD,Chad,2022,42597,46,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,CHN,China,2022,19,316,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,CMR,Cameroon,2022,0,0,989079,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,COG,Congo,2022,5,26,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,COD,Dem. Rep. of the Congo,2022,0,10,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,CRI,Costa Rica,2022,0,22,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,CYP,Cyprus,2022,188,3465,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,DNK,Denmark,2022,9,9,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,ECU,Ecuador,2022,21,5,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,FIN,Finland,2022,158,72,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,FRA,France,2022,2981,1054,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,GAB,Gabon,2022,5,5,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,GBR,United Kingdom of Great Britain and Northern Ireland,2022,826,491,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,DEU,Germany,2022,1151,1334,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,GHA,Ghana,2022,380,295,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,GRC,Greece,2022,1145,344,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,GUY,Guyana,2022,0,5,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,HKG,"China, Hong Kong SAR",2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,HRV,Croatia,2022,5,13,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,HUN,Hungary,2022,43,0,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,ISL,Iceland,2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,CIV,Cote d'Ivoire,2022,16,20,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,IND,India,2022,31,250,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,IDN,Indonesia,2022,0,19,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,IRL,Ireland,2022,110,30,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,ISR,Israel,2022,0,55,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,ITA,Italy,2022,1752,622,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,JPN,Japan,2022,26,0,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,KEN,Kenya,2022,0,59,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,KOR,Rep. of Korea,2022,23,163,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,LBR,Liberia,2022,6,0,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,LBY,Libya,2022,0,5,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,LBN,Lebanon,2022,10,7,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,LSO,Lesotho,2022,5,16,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,LTU,Lithuania,2022,6,6,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,LUX,Luxembourg,2022,39,35,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,MRT,Mauritania,2022,19,167,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,MDA,Rep. of Moldova,2022,0,5,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,MEX,Mexico,2022,32,573,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,MLI,Mali,2022,6,12,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,MYS,Malaysia,2022,12,18,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,MAR,Morocco,2022,174,605,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,MLT,Malta,2022,10,21,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,NAM,Namibia,2022,26,24,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,NLD,Netherlands (Kingdom of the),2022,100,27,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,NER,Niger,2022,19,206,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,NGA,Nigeria,2022,86731,279,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,NOR,Norway,2022,17,0,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,NZL,New Zealand,2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Oceania
+CMR,PAN,Panama,2022,10,5,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,PRY,Paraguay,2022,0,5,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,PER,Peru,2022,20,0,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,PHL,Philippines,2022,39,100,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,POL,Poland,2022,7,26,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,PRT,Portugal,2022,233,15,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,ROU,Romania,2022,26,8,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,ZAF,South Africa,2022,282,764,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,RWA,Rwanda,2022,0,7,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,SOM,Somalia,2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,ESP,Spain,2022,157,450,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,SSD,South Sudan,2022,5,0,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,SDN,Sudan,2022,7,0,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,SVK,Slovakia,2022,10,0,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,SVN,Slovenia,2022,10,6,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,SWZ,Eswatini,2022,5,16,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,SWE,Sweden,2022,234,105,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,CHE,Switzerland,2022,251,48,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,THA,Thailand,2022,60,19,0,0,Cameroon,Sub-Saharan Africa,Asia
+CMR,TGO,Togo,2022,9,25,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,TTO,Trinidad and Tobago,2022,6,6,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,TUN,Tunisia,2022,53,483,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,UGA,Uganda,2022,5,8,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,UKR,Ukraine,2022,5,9,0,0,Cameroon,Sub-Saharan Africa,Europe
+CMR,URY,Uruguay,2022,13,5,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,USA,United States of America,2022,5214,5885,0,0,Cameroon,Sub-Saharan Africa,Americas
+CMR,ZMB,Zambia,2022,18,7,0,0,Cameroon,Sub-Saharan Africa,Africa
+CMR,ZWE,Zimbabwe,2022,0,11,0,0,Cameroon,Sub-Saharan Africa,Africa
+COD,DZA,Algeria,2022,79,124,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,AGO,Angola,2022,22641,500,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,EGY,Egypt,2022,48,16,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,ARG,Argentina,2022,26,29,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,AUS,Australia,2022,59,50,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Oceania
+COD,AUT,Austria,2022,325,67,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,BDI,Burundi,2022,83887,3620,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,BEL,Belgium,2022,1451,1235,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,BEN,Benin,2022,34,57,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,BFA,Burkina Faso,2022,19,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,BWA,Botswana,2022,294,97,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,BRA,Brazil,2022,1696,2381,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,BGR,Bulgaria,2022,0,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,CAN,Canada,2022,1213,2153,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,CAF,Central African Rep.,2022,6365,254,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,TCD,Chad,2022,264,31,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,CHN,China,2022,19,6,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,CHL,Chile,2022,5,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,CMR,Cameroon,2022,455,171,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,COG,Congo,2022,12191,14634,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,COD,Dem. Rep. of the Congo,2022,0,0,5541021,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,COM,Comoros,2022,12,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,CRI,Costa Rica,2022,12,65,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,CYP,Cyprus,2022,51,4682,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,CZE,Czechia,2022,5,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,DNK,Denmark,2022,57,18,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,DJI,Djibouti,2022,5,15,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,ECU,Ecuador,2022,8,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,ETH,Ethiopia,2022,848,209,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,FIN,Finland,2022,88,37,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,FRA,France,2022,32763,3537,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,GAB,Gabon,2022,67,27,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,GMB,Gambia,2022,49,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,GBR,United Kingdom of Great Britain and Northern Ireland,2022,856,287,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,GEO,Georgia,2022,5,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,DEU,Germany,2022,1371,696,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,GHA,Ghana,2022,69,17,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,GRC,Greece,2022,2733,1094,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,GIN,Guinea,2022,54,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,HKG,"China, Hong Kong SAR",2022,8,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,HRV,Croatia,2022,7,18,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,HUN,Hungary,2022,24,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,ISL,Iceland,2022,5,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,CIV,Cote d'Ivoire,2022,123,17,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,IND,India,2022,76,150,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,IDN,Indonesia,2022,10,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,IRL,Ireland,2022,427,215,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,ISR,Israel,2022,0,215,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,ITA,Italy,2022,703,69,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,JPN,Japan,2022,25,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,KEN,Kenya,2022,33005,20975,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,KOR,Rep. of Korea,2022,67,34,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,LBR,Liberia,2022,33,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,LBN,Lebanon,2022,5,11,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,LSO,Lesotho,2022,188,170,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,LUX,Luxembourg,2022,47,20,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,MDG,Madagascar,2022,5,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,MRT,Mauritania,2022,33,29,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,MEX,Mexico,2022,75,681,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,MLI,Mali,2022,280,42,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,MYS,Malaysia,2022,9,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,MWI,Malawi,2022,25454,9552,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,MAR,Morocco,2022,183,203,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,MOZ,Mozambique,2022,3068,8594,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,MLT,Malta,2022,5,7,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,NAM,Namibia,2022,4051,2232,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,NLD,Netherlands (Kingdom of the),2022,780,33,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,NER,Niger,2022,48,38,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,NGA,Nigeria,2022,667,97,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,NOR,Norway,2022,361,17,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,NZL,New Zealand,2022,5,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Oceania
+COD,PAN,Panama,2022,5,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,PER,Peru,2022,8,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,PHL,Philippines,2022,14,26,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,POL,Poland,2022,0,22,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,PRT,Portugal,2022,157,20,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,ROU,Romania,2022,16,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,ZAF,South Africa,2022,19777,22390,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,RUS,Russian Federation,2022,11,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,RWA,Rwanda,2022,71966,154,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,SEN,Senegal,2022,5,15,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,ESP,Spain,2022,174,95,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,0,7,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,SSD,South Sudan,2022,10111,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,SDN,Sudan,2022,437,330,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,SVK,Slovakia,2022,16,0,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,SVN,Slovenia,2022,10,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,SWZ,Eswatini,2022,510,205,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,SWE,Sweden,2022,829,75,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,CHE,Switzerland,2022,1136,169,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,TZA,United Rep. of Tanzania,2022,50632,19592,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,THA,Thailand,2022,18,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,TGO,Togo,2022,108,91,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,TUN,Tunisia,2022,0,125,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,UGA,Uganda,2022,476222,3142,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,UKR,Ukraine,2022,12,5,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Europe
+COD,USA,United States of America,2022,1555,4275,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Americas
+COD,YEM,Yemen,2022,0,6,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Asia
+COD,ZMB,Zambia,2022,50131,1931,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+COD,ZWE,Zimbabwe,2022,8919,2856,0,0,"Congo, Democratic Republic of the",Sub-Saharan Africa,Africa
+ETH,DZA,Algeria,2022,0,5,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,AGO,Angola,2022,0,57,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,EGY,Egypt,2022,5814,10010,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,ARG,Argentina,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,AUS,Australia,2022,473,112,0,0,Ethiopia,Sub-Saharan Africa,Oceania
+ETH,AUT,Austria,2022,262,43,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,BEL,Belgium,2022,263,290,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,BLR,Belarus,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,BRA,Brazil,2022,29,54,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,BGR,Bulgaria,2022,10,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,CAN,Canada,2022,998,619,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,TCD,Chad,2022,23,16,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,CHN,China,2022,0,15,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,COD,Dem. Rep. of the Congo,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,COL,Colombia,2022,7,0,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,CRI,Costa Rica,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,CYP,Cyprus,2022,10,27,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,CZE,Czechia,2022,6,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,DNK,Denmark,2022,92,13,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,DJI,Djibouti,2022,3710,8597,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,ECU,Ecuador,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,ERI,Eritrea,2022,15,0,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,ETH,Ethiopia,2022,0,0,2730000,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,FIN,Finland,2022,157,58,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,FRA,France,2022,3478,401,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,GBR,United Kingdom of Great Britain and Northern Ireland,2022,2211,1692,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,GEO,Georgia,2022,0,5,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,DEU,Germany,2022,5378,2557,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,GHA,Ghana,2022,10,7,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,GRC,Greece,2022,640,99,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,HKG,"China, Hong Kong SAR",2022,6,0,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,HUN,Hungary,2022,41,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,ISL,Iceland,2022,14,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,CIV,Cote d'Ivoire,2022,7,5,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,IND,India,2022,26,67,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,IDN,Indonesia,2022,100,43,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,IRL,Ireland,2022,90,63,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,IRQ,Iraq,2022,0,10,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,ISR,Israel,2022,111,867,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,ITA,Italy,2022,980,84,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,JOR,Jordan,2022,22,17,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,JPN,Japan,2022,36,0,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,KEN,Kenya,2022,21620,11117,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,KOR,Rep. of Korea,2022,179,232,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,KWT,Kuwait,2022,0,6,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,LBY,Libya,2022,31,1763,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,LBN,Lebanon,2022,166,1377,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,LSO,Lesotho,2022,8,9,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,LTU,Lithuania,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,LUX,Luxembourg,2022,70,45,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,MRT,Mauritania,2022,8,8,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,MDA,Rep. of Moldova,2022,0,5,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,MEX,Mexico,2022,6,42,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,MYS,Malaysia,2022,10,12,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,MWI,Malawi,2022,14,90,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,MAR,Morocco,2022,0,14,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,MOZ,Mozambique,2022,9,16,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,MLT,Malta,2022,174,33,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,NAM,Namibia,2022,6,0,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,NLD,Netherlands (Kingdom of the),2022,707,305,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,NER,Niger,2022,14,46,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,NGA,Nigeria,2022,8,5,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,NOR,Norway,2022,1083,75,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,NZL,New Zealand,2022,19,0,0,0,Ethiopia,Sub-Saharan Africa,Oceania
+ETH,PER,Peru,2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,PHL,Philippines,2022,5,7,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,POL,Poland,2022,10,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,PRT,Portugal,2022,18,5,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,ROU,Romania,2022,7,7,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,ZAF,South Africa,2022,13002,22814,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,RWA,Rwanda,2022,26,22,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,SOM,Somalia,2022,4944,18249,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,ESP,Spain,2022,108,30,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,5,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,SSD,South Sudan,2022,4151,239,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,SDN,Sudan,2022,55455,15522,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,SWZ,Eswatini,2022,37,113,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,SWE,Sweden,2022,2534,319,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,CHE,Switzerland,2022,1837,174,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,SYR,Syrian Arab Rep.,2022,12,0,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,THA,Thailand,2022,10,12,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,TUN,Tunisia,2022,13,8,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,ARE,United Arab Emirates,2022,0,5,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,UGA,Uganda,2022,3710,1620,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,UKR,Ukraine,2022,23,0,0,0,Ethiopia,Sub-Saharan Africa,Europe
+ETH,USA,United States of America,2022,7661,9964,0,0,Ethiopia,Sub-Saharan Africa,Americas
+ETH,YEM,Yemen,2022,6720,11203,0,0,Ethiopia,Sub-Saharan Africa,Asia
+ETH,ZMB,Zambia,2022,53,0,0,0,Ethiopia,Sub-Saharan Africa,Africa
+ETH,ZWE,Zimbabwe,2022,76,16,0,0,Ethiopia,Sub-Saharan Africa,Africa
+GAB,AUT,Austria,2022,5,0,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,BEL,Belgium,2022,31,30,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,CAN,Canada,2022,36,34,0,0,Gabon,Sub-Saharan Africa,Americas
+GAB,CMR,Cameroon,2022,0,5,0,0,Gabon,Sub-Saharan Africa,Africa
+GAB,FRA,France,2022,588,180,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,GBR,United Kingdom of Great Britain and Northern Ireland,2022,9,7,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,DEU,Germany,2022,17,18,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,GRC,Greece,2022,5,10,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,ITA,Italy,2022,0,6,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,LUX,Luxembourg,2022,5,0,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,MAR,Morocco,2022,0,9,0,0,Gabon,Sub-Saharan Africa,Africa
+GAB,PRT,Portugal,2022,5,0,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,ZAF,South Africa,2022,0,5,0,0,Gabon,Sub-Saharan Africa,Africa
+GAB,ESP,Spain,2022,7,5,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,CHE,Switzerland,2022,5,5,0,0,Gabon,Sub-Saharan Africa,Europe
+GAB,TGO,Togo,2022,0,5,0,0,Gabon,Sub-Saharan Africa,Africa
+GAB,USA,United States of America,2022,59,398,0,0,Gabon,Sub-Saharan Africa,Americas
+GHA,DZA,Algeria,2022,0,13,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,ARG,Argentina,2022,37,144,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,AUS,Australia,2022,59,151,0,0,Ghana,Sub-Saharan Africa,Oceania
+GHA,AUT,Austria,2022,16,22,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,BEL,Belgium,2022,16,80,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,BRA,Brazil,2022,50,1938,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,CAN,Canada,2022,230,579,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,CHN,China,2022,0,28,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,CHL,Chile,2022,0,8,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,COL,Colombia,2022,5,0,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,CRI,Costa Rica,2022,0,61,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,CYP,Cyprus,2022,0,49,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,DNK,Denmark,2022,8,5,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,ECU,Ecuador,2022,5,0,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,FIN,Finland,2022,35,23,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,FRA,France,2022,611,63,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,GBR,United Kingdom of Great Britain and Northern Ireland,2022,338,470,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,GEO,Georgia,2022,0,5,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,DEU,Germany,2022,908,670,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,GRC,Greece,2022,102,142,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,HUN,Hungary,2022,12,0,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,ISL,Iceland,2022,5,7,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,IND,India,2022,0,66,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,IRL,Ireland,2022,35,87,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,ISR,Israel,2022,0,271,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,ITA,Italy,2022,2473,394,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,KOR,Rep. of Korea,2022,0,204,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,LBN,Lebanon,2022,0,5,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,MRT,Mauritania,2022,0,14,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,MEX,Mexico,2022,50,599,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,MNE,Montenegro,2022,5,0,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,MAR,Morocco,2022,0,6,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,MLT,Malta,2022,8,35,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,NLD,Netherlands (Kingdom of the),2022,175,21,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,NER,Niger,2022,0,5,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,NGA,Nigeria,2022,5,5,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,NOR,Norway,2022,6,0,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,PER,Peru,2022,5,0,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,PHL,Philippines,2022,5,0,0,0,Ghana,Sub-Saharan Africa,Asia
+GHA,POL,Poland,2022,6,5,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,PRT,Portugal,2022,565,10,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,ZAF,South Africa,2022,5,385,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,ESP,Spain,2022,29,155,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,SVN,Slovenia,2022,0,5,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,SWE,Sweden,2022,61,30,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,CHE,Switzerland,2022,22,11,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,TGO,Togo,2022,8513,0,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,TTO,Trinidad and Tobago,2022,0,49,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,TUN,Tunisia,2022,0,7,0,0,Ghana,Sub-Saharan Africa,Africa
+GHA,UKR,Ukraine,2022,0,5,0,0,Ghana,Sub-Saharan Africa,Europe
+GHA,URY,Uruguay,2022,0,21,0,0,Ghana,Sub-Saharan Africa,Americas
+GHA,USA,United States of America,2022,544,1930,0,0,Ghana,Sub-Saharan Africa,Americas
+GNB,DZA,Algeria,2022,0,6,0,0,Guinea-Bissau,Sub-Saharan Africa,Africa
+GNB,AGO,Angola,2022,7,268,0,0,Guinea-Bissau,Sub-Saharan Africa,Africa
+GNB,ARG,Argentina,2022,8,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Americas
+GNB,AUT,Austria,2022,5,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,BEL,Belgium,2022,6,15,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,BRA,Brazil,2022,26,1484,0,0,Guinea-Bissau,Sub-Saharan Africa,Americas
+GNB,CAN,Canada,2022,5,13,0,0,Guinea-Bissau,Sub-Saharan Africa,Americas
+GNB,CYP,Cyprus,2022,0,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Asia
+GNB,DNK,Denmark,2022,5,0,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,FRA,France,2022,1300,71,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,GBR,United Kingdom of Great Britain and Northern Ireland,2022,9,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,DEU,Germany,2022,100,74,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,GRC,Greece,2022,0,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,ITA,Italy,2022,451,68,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,LUX,Luxembourg,2022,5,0,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,MEX,Mexico,2022,0,20,0,0,Guinea-Bissau,Sub-Saharan Africa,Americas
+GNB,MAR,Morocco,2022,0,76,0,0,Guinea-Bissau,Sub-Saharan Africa,Africa
+GNB,NLD,Netherlands (Kingdom of the),2022,5,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,NGA,Nigeria,2022,5,0,0,0,Guinea-Bissau,Sub-Saharan Africa,Africa
+GNB,NOR,Norway,2022,5,0,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,PRT,Portugal,2022,9,20,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,ZAF,South Africa,2022,0,7,0,0,Guinea-Bissau,Sub-Saharan Africa,Africa
+GNB,ESP,Spain,2022,13,60,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,0,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,SWE,Sweden,2022,7,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,CHE,Switzerland,2022,46,0,0,0,Guinea-Bissau,Sub-Saharan Africa,Europe
+GNB,URY,Uruguay,2022,0,5,0,0,Guinea-Bissau,Sub-Saharan Africa,Americas
+GNB,USA,United States of America,2022,20,64,0,0,Guinea-Bissau,Sub-Saharan Africa,Americas
+KEN,EGY,Egypt,2022,12,6,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,AUS,Australia,2022,117,355,0,0,Kenya,Sub-Saharan Africa,Oceania
+KEN,AUT,Austria,2022,17,8,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,BDI,Burundi,2022,0,0,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,BEL,Belgium,2022,15,15,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,BRA,Brazil,2022,11,54,0,0,Kenya,Sub-Saharan Africa,Americas
+KEN,CAN,Canada,2022,483,401,0,0,Kenya,Sub-Saharan Africa,Americas
+KEN,CHN,China,2022,0,11,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,CHL,Chile,2022,5,0,0,0,Kenya,Sub-Saharan Africa,Americas
+KEN,CYP,Cyprus,2022,0,8,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,DNK,Denmark,2022,5,0,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,ETH,Ethiopia,2022,4023,0,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,FIN,Finland,2022,18,13,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,FRA,France,2022,208,39,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,GBR,United Kingdom of Great Britain and Northern Ireland,2022,337,390,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,DEU,Germany,2022,160,474,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,GRC,Greece,2022,31,6,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,ISL,Iceland,2022,5,0,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,IND,India,2022,0,34,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,IRL,Ireland,2022,51,49,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,ISR,Israel,2022,0,133,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,ITA,Italy,2022,22,17,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,JOR,Jordan,2022,5,5,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,KEN,Kenya,2022,0,0,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,KOR,Rep. of Korea,2022,0,42,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,LBN,Lebanon,2022,0,18,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,MEX,Mexico,2022,0,5,0,0,Kenya,Sub-Saharan Africa,Americas
+KEN,NAM,Namibia,2022,5,5,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,NLD,Netherlands (Kingdom of the),2022,29,15,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,NOR,Norway,2022,8,0,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,PHL,Philippines,2022,0,5,0,0,Kenya,Sub-Saharan Africa,Asia
+KEN,PRT,Portugal,2022,27,0,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,ZAF,South Africa,2022,112,518,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,ESP,Spain,2022,16,5,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,SWE,Sweden,2022,82,21,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,CHE,Switzerland,2022,37,9,0,0,Kenya,Sub-Saharan Africa,Europe
+KEN,TZA,United Rep. of Tanzania,2022,0,6,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,UGA,Uganda,2022,231,22,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,USA,United States of America,2022,1518,7512,0,0,Kenya,Sub-Saharan Africa,Americas
+KEN,ZMB,Zambia,2022,5,0,0,0,Kenya,Sub-Saharan Africa,Africa
+KEN,ZWE,Zimbabwe,2022,0,8,0,0,Kenya,Sub-Saharan Africa,Africa
+LBR,DZA,Algeria,2022,0,114,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,AGO,Angola,2022,163,476,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,ARG,Argentina,2022,42,0,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,AUS,Australia,2022,44,20,0,0,Liberia,Sub-Saharan Africa,Oceania
+LBR,AUT,Austria,2022,10,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,BEL,Belgium,2022,16,40,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,BEN,Benin,2022,0,5,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,BRA,Brazil,2022,259,27,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,CAN,Canada,2022,107,93,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,CAF,Central African Rep.,2022,6,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,CHN,China,2022,0,6,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,CMR,Cameroon,2022,9,5,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,COD,Dem. Rep. of the Congo,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,COL,Colombia,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,CYP,Cyprus,2022,6,363,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,ECU,Ecuador,2022,6,0,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,FIN,Finland,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,FRA,France,2022,367,42,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,GMB,Gambia,2022,15,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,GBR,United Kingdom of Great Britain and Northern Ireland,2022,26,32,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,DEU,Germany,2022,146,259,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,GHA,Ghana,2022,629,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,GNB,Guinea-Bissau,2022,8,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,GRC,Greece,2022,6,12,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,GIN,Guinea,2022,328,20,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,CIV,Cote d'Ivoire,2022,1079,7,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,IND,India,2022,0,5,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,IDN,Indonesia,2022,0,7,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,IRL,Ireland,2022,7,5,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,ISR,Israel,2022,0,5,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,ITA,Italy,2022,342,48,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,KOR,Rep. of Korea,2022,12,158,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,LBY,Libya,2022,0,5,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,LUX,Luxembourg,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,MRT,Mauritania,2022,7,23,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,MEX,Mexico,2022,0,5,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,MYS,Malaysia,2022,20,9,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,MAR,Morocco,2022,0,43,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,MLT,Malta,2022,6,5,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,NLD,Netherlands (Kingdom of the),2022,95,9,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,NER,Niger,2022,0,9,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,NGA,Nigeria,2022,11,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,NOR,Norway,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,PAN,Panama,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,PHL,Philippines,2022,5,9,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,PRT,Portugal,2022,24,5,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,ZAF,South Africa,2022,43,21,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,SAU,Saudi Arabia,2022,9,0,0,0,Liberia,Sub-Saharan Africa,Asia
+LBR,SEN,Senegal,2022,0,5,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,SLE,Sierra Leone,2022,0,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,ESP,Spain,2022,18,35,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,SVK,Slovakia,2022,5,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,SWE,Sweden,2022,11,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,CHE,Switzerland,2022,37,0,0,0,Liberia,Sub-Saharan Africa,Europe
+LBR,TGO,Togo,2022,0,6,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,TUN,Tunisia,2022,0,67,0,0,Liberia,Sub-Saharan Africa,Africa
+LBR,USA,United States of America,2022,1187,1088,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,VEN,Venezuela (Bolivarian Republic of),2022,9,0,0,0,Liberia,Sub-Saharan Africa,Americas
+LBR,ZMB,Zambia,2022,6,0,0,0,Liberia,Sub-Saharan Africa,Africa
+LBY,DZA,Algeria,2022,21,16,0,0,Libya,Northern Africa,Africa
+LBY,EGY,Egypt,2022,5,5,0,0,Libya,Northern Africa,Africa
+LBY,ARG,Argentina,2022,5,5,0,0,Libya,Northern Africa,Americas
+LBY,AUS,Australia,2022,1168,41,0,0,Libya,Northern Africa,Oceania
+LBY,AUT,Austria,2022,150,71,0,0,Libya,Northern Africa,Europe
+LBY,AZE,Azerbaijan,2022,5,0,0,0,Libya,Northern Africa,Asia
+LBY,BEL,Belgium,2022,77,215,0,0,Libya,Northern Africa,Europe
+LBY,BLR,Belarus,2022,7,0,0,0,Libya,Northern Africa,Europe
+LBY,BRA,Brazil,2022,7,56,0,0,Libya,Northern Africa,Americas
+LBY,BGR,Bulgaria,2022,0,5,0,0,Libya,Northern Africa,Europe
+LBY,CAN,Canada,2022,376,143,0,0,Libya,Northern Africa,Americas
+LBY,TCD,Chad,2022,33,15,0,0,Libya,Northern Africa,Africa
+LBY,CYP,Cyprus,2022,12,0,0,0,Libya,Northern Africa,Asia
+LBY,CZE,Czechia,2022,24,0,0,0,Libya,Northern Africa,Europe
+LBY,DNK,Denmark,2022,0,5,0,0,Libya,Northern Africa,Europe
+LBY,FIN,Finland,2022,32,7,0,0,Libya,Northern Africa,Europe
+LBY,FRA,France,2022,2430,148,0,0,Libya,Northern Africa,Europe
+LBY,GBR,United Kingdom of Great Britain and Northern Ireland,2022,4683,1134,0,0,Libya,Northern Africa,Europe
+LBY,DEU,Germany,2022,2442,1161,0,0,Libya,Northern Africa,Europe
+LBY,GHA,Ghana,2022,7,6,0,0,Libya,Northern Africa,Africa
+LBY,GRC,Greece,2022,71,5,0,0,Libya,Northern Africa,Europe
+LBY,HRV,Croatia,2022,5,0,0,0,Libya,Northern Africa,Europe
+LBY,HUN,Hungary,2022,7,0,0,0,Libya,Northern Africa,Europe
+LBY,ISL,Iceland,2022,14,14,0,0,Libya,Northern Africa,Europe
+LBY,IND,India,2022,8,6,0,0,Libya,Northern Africa,Asia
+LBY,IDN,Indonesia,2022,10,5,0,0,Libya,Northern Africa,Asia
+LBY,IRL,Ireland,2022,202,14,0,0,Libya,Northern Africa,Europe
+LBY,ITA,Italy,2022,1204,241,0,0,Libya,Northern Africa,Europe
+LBY,JOR,Jordan,2022,48,105,0,0,Libya,Northern Africa,Asia
+LBY,KOR,Rep. of Korea,2022,17,77,0,0,Libya,Northern Africa,Asia
+LBY,LBY,Libya,2022,0,0,161613,0,Libya,Northern Africa,Africa
+LBY,LBN,Lebanon,2022,11,16,0,0,Libya,Northern Africa,Asia
+LBY,LUX,Luxembourg,2022,9,25,0,0,Libya,Northern Africa,Europe
+LBY,MRT,Mauritania,2022,8,5,0,0,Libya,Northern Africa,Africa
+LBY,MDA,Rep. of Moldova,2022,5,0,0,0,Libya,Northern Africa,Europe
+LBY,MYS,Malaysia,2022,14,16,0,0,Libya,Northern Africa,Asia
+LBY,MAR,Morocco,2022,51,8,0,0,Libya,Northern Africa,Africa
+LBY,MLT,Malta,2022,2859,132,0,0,Libya,Northern Africa,Europe
+LBY,NLD,Netherlands (Kingdom of the),2022,304,179,0,0,Libya,Northern Africa,Europe
+LBY,NER,Niger,2022,6,0,0,0,Libya,Northern Africa,Africa
+LBY,NGA,Nigeria,2022,5,5,0,0,Libya,Northern Africa,Africa
+LBY,NOR,Norway,2022,54,7,0,0,Libya,Northern Africa,Europe
+LBY,NZL,New Zealand,2022,20,0,0,0,Libya,Northern Africa,Oceania
+LBY,PHL,Philippines,2022,0,5,0,0,Libya,Northern Africa,Asia
+LBY,POL,Poland,2022,30,0,0,0,Libya,Northern Africa,Europe
+LBY,PRT,Portugal,2022,33,0,0,0,Libya,Northern Africa,Europe
+LBY,ROU,Romania,2022,5,0,0,0,Libya,Northern Africa,Europe
+LBY,RUS,Russian Federation,2022,5,0,0,0,Libya,Northern Africa,Europe
+LBY,ESP,Spain,2022,158,35,0,0,Libya,Northern Africa,Europe
+LBY,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,47,0,0,0,Libya,Northern Africa,Europe
+LBY,SVK,Slovakia,2022,11,5,0,0,Libya,Northern Africa,Europe
+LBY,SVN,Slovenia,2022,0,5,0,0,Libya,Northern Africa,Europe
+LBY,SWE,Sweden,2022,245,40,0,0,Libya,Northern Africa,Europe
+LBY,CHE,Switzerland,2022,307,40,0,0,Libya,Northern Africa,Europe
+LBY,SYR,Syrian Arab Rep.,2022,10,5,0,0,Libya,Northern Africa,Asia
+LBY,TUN,Tunisia,2022,86,134,0,0,Libya,Northern Africa,Africa
+LBY,UKR,Ukraine,2022,10,0,0,0,Libya,Northern Africa,Europe
+LBY,URY,Uruguay,2022,5,0,0,0,Libya,Northern Africa,Americas
+LBY,USA,United States of America,2022,438,1914,0,0,Libya,Northern Africa,Americas
+LBY,VEN,Venezuela (Bolivarian Republic of),2022,5,0,0,0,Libya,Northern Africa,Americas
+MLI,DZA,Algeria,2022,222,674,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,EGY,Egypt,2022,0,6,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,ARG,Argentina,2022,9,0,0,0,Mali,Sub-Saharan Africa,Americas
+MLI,AUT,Austria,2022,13,13,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,BDI,Burundi,2022,12,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,BEL,Belgium,2022,91,85,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,BEN,Benin,2022,49,26,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,BFA,Burkina Faso,2022,34116,413,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,BRA,Brazil,2022,190,362,0,0,Mali,Sub-Saharan Africa,Americas
+MLI,BGR,Bulgaria,2022,6,0,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,CAN,Canada,2022,120,161,0,0,Mali,Sub-Saharan Africa,Americas
+MLI,TCD,Chad,2022,7,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,CMR,Cameroon,2022,23,359,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,COG,Congo,2022,0,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,COD,Dem. Rep. of the Congo,2022,9,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,CYP,Cyprus,2022,0,6,0,0,Mali,Sub-Saharan Africa,Asia
+MLI,DJI,Djibouti,2022,5,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,ECU,Ecuador,2022,5,0,0,0,Mali,Sub-Saharan Africa,Americas
+MLI,ETH,Ethiopia,2022,0,5,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,FIN,Finland,2022,8,0,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,FRA,France,2022,8436,1090,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,GBR,United Kingdom of Great Britain and Northern Ireland,2022,38,75,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,DEU,Germany,2022,289,285,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,GHA,Ghana,2022,0,5,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,GRC,Greece,2022,212,42,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,GIN,Guinea,2022,9,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,HRV,Croatia,2022,0,5,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,ISL,Iceland,2022,5,0,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,CIV,Cote d'Ivoire,2022,25,13,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,IDN,Indonesia,2022,0,5,0,0,Mali,Sub-Saharan Africa,Asia
+MLI,ISR,Israel,2022,0,5,0,0,Mali,Sub-Saharan Africa,Asia
+MLI,ITA,Italy,2022,10111,1055,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,KOR,Rep. of Korea,2022,11,120,0,0,Mali,Sub-Saharan Africa,Asia
+MLI,LBR,Liberia,2022,19,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,LUX,Luxembourg,2022,5,5,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,MRT,Mauritania,2022,99297,3211,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,MEX,Mexico,2022,5,79,0,0,Mali,Sub-Saharan Africa,Americas
+MLI,MLI,Mali,2022,0,0,379932,0,Mali,Sub-Saharan Africa,Africa
+MLI,MYS,Malaysia,2022,5,0,0,0,Mali,Sub-Saharan Africa,Asia
+MLI,MAR,Morocco,2022,60,589,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,MLT,Malta,2022,20,44,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,NLD,Netherlands (Kingdom of the),2022,8,18,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,NER,Niger,2022,65734,95,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,NGA,Nigeria,2022,145,29,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,NOR,Norway,2022,8,0,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,PRT,Portugal,2022,28,5,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,ROU,Romania,2022,6,0,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,ZAF,South Africa,2022,0,50,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,SEN,Senegal,2022,0,5,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,ESP,Spain,2022,5357,2450,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,SWE,Sweden,2022,38,0,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,CHE,Switzerland,2022,60,12,0,0,Mali,Sub-Saharan Africa,Europe
+MLI,TGO,Togo,2022,76,41,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,TUN,Tunisia,2022,23,118,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,UGA,Uganda,2022,5,0,0,0,Mali,Sub-Saharan Africa,Africa
+MLI,USA,United States of America,2022,800,679,0,0,Mali,Sub-Saharan Africa,Americas
+MLI,ZWE,Zimbabwe,2022,6,120,0,0,Mali,Sub-Saharan Africa,Africa
+MOZ,AUS,Australia,2022,0,10,0,0,Mozambique,Sub-Saharan Africa,Oceania
+MOZ,BEL,Belgium,2022,0,10,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,BRA,Brazil,2022,5,87,0,0,Mozambique,Sub-Saharan Africa,Americas
+MOZ,CAN,Canada,2022,7,5,0,0,Mozambique,Sub-Saharan Africa,Americas
+MOZ,FRA,France,2022,16,0,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,GBR,United Kingdom of Great Britain and Northern Ireland,2022,6,5,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,DEU,Germany,2022,14,23,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,ISL,Iceland,2022,5,0,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,IDN,Indonesia,2022,0,5,0,0,Mozambique,Sub-Saharan Africa,Asia
+MOZ,IRL,Ireland,2022,5,6,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,ISR,Israel,2022,0,5,0,0,Mozambique,Sub-Saharan Africa,Asia
+MOZ,KEN,Kenya,2022,9,0,0,0,Mozambique,Sub-Saharan Africa,Africa
+MOZ,MEX,Mexico,2022,0,5,0,0,Mozambique,Sub-Saharan Africa,Americas
+MOZ,MWI,Malawi,2022,0,33,0,0,Mozambique,Sub-Saharan Africa,Africa
+MOZ,MOZ,Mozambique,2022,0,0,1028743,0,Mozambique,Sub-Saharan Africa,Africa
+MOZ,ZAF,South Africa,2022,0,26,0,0,Mozambique,Sub-Saharan Africa,Africa
+MOZ,SOM,Somalia,2022,0,5,0,0,Mozambique,Sub-Saharan Africa,Africa
+MOZ,ESP,Spain,2022,10,0,0,0,Mozambique,Sub-Saharan Africa,Europe
+MOZ,USA,United States of America,2022,32,57,0,0,Mozambique,Sub-Saharan Africa,Americas
+MOZ,ZWE,Zimbabwe,2022,0,8299,0,0,Mozambique,Sub-Saharan Africa,Africa
+NAM,AUT,Austria,2022,0,5,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,BEL,Belgium,2022,0,5,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,BWA,Botswana,2022,5,0,0,0,Namibia,Sub-Saharan Africa,Africa
+NAM,BRA,Brazil,2022,0,24,0,0,Namibia,Sub-Saharan Africa,Americas
+NAM,CAN,Canada,2022,25,78,0,0,Namibia,Sub-Saharan Africa,Americas
+NAM,CRI,Costa Rica,2022,0,5,0,0,Namibia,Sub-Saharan Africa,Americas
+NAM,GBR,United Kingdom of Great Britain and Northern Ireland,2022,234,1194,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,DEU,Germany,2022,8,50,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,NAM,Namibia,2022,0,0,0,0,Namibia,Sub-Saharan Africa,Africa
+NAM,NLD,Netherlands (Kingdom of the),2022,5,0,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,PRT,Portugal,2022,21,0,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,CHE,Switzerland,2022,0,5,0,0,Namibia,Sub-Saharan Africa,Europe
+NAM,USA,United States of America,2022,19,78,0,0,Namibia,Sub-Saharan Africa,Americas
+RWA,AGO,Angola,2022,493,140,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,EGY,Egypt,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,AUS,Australia,2022,94,50,0,0,Rwanda,Sub-Saharan Africa,Oceania
+RWA,AUT,Austria,2022,13,5,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,BDI,Burundi,2022,720,313,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,BEL,Belgium,2022,705,465,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,BEN,Benin,2022,0,5,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,BFA,Burkina Faso,2022,7,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,BWA,Botswana,2022,18,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,BRA,Brazil,2022,18,9,0,0,Rwanda,Sub-Saharan Africa,Americas
+RWA,CAN,Canada,2022,701,565,0,0,Rwanda,Sub-Saharan Africa,Americas
+RWA,CAF,Central African Rep.,2022,229,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,TCD,Chad,2022,14,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,CHN,China,2022,9,0,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,CMR,Cameroon,2022,257,165,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,COG,Congo,2022,2571,477,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,COD,Dem. Rep. of the Congo,2022,208755,136,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,CYP,Cyprus,2022,5,26,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,DNK,Denmark,2022,9,5,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,ECU,Ecuador,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Americas
+RWA,ETH,Ethiopia,2022,11,7,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,FIN,Finland,2022,48,62,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,FRA,France,2022,4564,387,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,GBR,United Kingdom of Great Britain and Northern Ireland,2022,103,55,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,DEU,Germany,2022,296,674,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,GHA,Ghana,2022,26,5,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,GRC,Greece,2022,9,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,GIN,Guinea,2022,10,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,HKG,"China, Hong Kong SAR",2022,37,0,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,CIV,Cote d'Ivoire,2022,50,6,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,IND,India,2022,5,10,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,IRL,Ireland,2022,28,5,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,ISR,Israel,2022,0,69,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,ITA,Italy,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,JPN,Japan,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,KEN,Kenya,2022,811,1493,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,KOR,Rep. of Korea,2022,5,76,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,LBR,Liberia,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,LUX,Luxembourg,2022,15,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,MRT,Mauritania,2022,0,5,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,MEX,Mexico,2022,0,5,0,0,Rwanda,Sub-Saharan Africa,Americas
+RWA,MLI,Mali,2022,10,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,MWI,Malawi,2022,2992,4815,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,MOZ,Mozambique,2022,757,3370,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,NAM,Namibia,2022,139,34,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,NLD,Netherlands (Kingdom of the),2022,97,8,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,NER,Niger,2022,12,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,NOR,Norway,2022,13,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,PHL,Philippines,2022,18,0,0,0,Rwanda,Sub-Saharan Africa,Asia
+RWA,POL,Poland,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,PRT,Portugal,2022,7,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,ROU,Romania,2022,13,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,ZAF,South Africa,2022,923,747,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,RWA,Rwanda,2022,0,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,SEN,Senegal,2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,ESP,Spain,2022,22,0,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,SSD,South Sudan,2022,0,0,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,SWZ,Eswatini,2022,191,75,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,SWE,Sweden,2022,62,29,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,CHE,Switzerland,2022,94,14,0,0,Rwanda,Sub-Saharan Africa,Europe
+RWA,TZA,United Rep. of Tanzania,2022,72,30,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,TGO,Togo,2022,111,7,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,UGA,Uganda,2022,20969,2282,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,USA,United States of America,2022,1184,1184,0,0,Rwanda,Sub-Saharan Africa,Americas
+RWA,VEN,Venezuela (Bolivarian Republic of),2022,5,0,0,0,Rwanda,Sub-Saharan Africa,Americas
+RWA,ZMB,Zambia,2022,724,12,0,0,Rwanda,Sub-Saharan Africa,Africa
+RWA,ZWE,Zimbabwe,2022,667,59,0,0,Rwanda,Sub-Saharan Africa,Africa
+STP,BRA,Brazil,2022,0,18,0,0,Sao Tome and Principe,Sub-Saharan Africa,Americas
+STP,FRA,France,2022,5,0,0,0,Sao Tome and Principe,Sub-Saharan Africa,Europe
+STP,GAB,Gabon,2022,6,0,0,0,Sao Tome and Principe,Sub-Saharan Africa,Africa
+STP,USA,United States of America,2022,0,5,0,0,Sao Tome and Principe,Sub-Saharan Africa,Americas
+SEN,DZA,Algeria,2022,0,9,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,ARG,Argentina,2022,43,1242,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,AUT,Austria,2022,12,12,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,BEL,Belgium,2022,327,305,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,BRA,Brazil,2022,15,6258,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,CAN,Canada,2022,181,325,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,CHL,Chile,2022,5,0,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,CMR,Cameroon,2022,0,7,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,CRI,Costa Rica,2022,0,5,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,CYP,Cyprus,2022,0,40,0,0,Senegal,Sub-Saharan Africa,Asia
+SEN,FIN,Finland,2022,5,0,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,FRA,France,2022,3175,686,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,GMB,Gambia,2022,3501,191,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,GBR,United Kingdom of Great Britain and Northern Ireland,2022,92,85,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,DEU,Germany,2022,165,250,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,GNB,Guinea-Bissau,2022,0,8,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,GRC,Greece,2022,71,55,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,ISL,Iceland,2022,5,5,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,CIV,Cote d'Ivoire,2022,0,5,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,IND,India,2022,0,28,0,0,Senegal,Sub-Saharan Africa,Asia
+SEN,IRL,Ireland,2022,6,5,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,ITA,Italy,2022,4601,597,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,JOR,Jordan,2022,0,5,0,0,Senegal,Sub-Saharan Africa,Asia
+SEN,KOR,Rep. of Korea,2022,0,17,0,0,Senegal,Sub-Saharan Africa,Asia
+SEN,LUX,Luxembourg,2022,14,5,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,MRT,Mauritania,2022,121,262,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,MEX,Mexico,2022,5,1388,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,MAR,Morocco,2022,119,1479,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,MLT,Malta,2022,5,29,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,NLD,Netherlands (Kingdom of the),2022,44,19,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,PRT,Portugal,2022,6,23,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,ZAF,South Africa,2022,0,326,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,ESP,Spain,2022,76,1880,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,SWE,Sweden,2022,53,12,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,CHE,Switzerland,2022,67,13,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,TUN,Tunisia,2022,0,25,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,UGA,Uganda,2022,7,0,0,0,Senegal,Sub-Saharan Africa,Africa
+SEN,UKR,Ukraine,2022,0,5,0,0,Senegal,Sub-Saharan Africa,Europe
+SEN,URY,Uruguay,2022,0,195,0,0,Senegal,Sub-Saharan Africa,Americas
+SEN,USA,United States of America,2022,387,1557,0,0,Senegal,Sub-Saharan Africa,Americas
+SLE,DZA,Algeria,2022,0,54,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,AGO,Angola,2022,412,1497,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,EGY,Egypt,2022,5,5,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,ARG,Argentina,2022,37,10,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,AUS,Australia,2022,38,115,0,0,Sierra Leone,Sub-Saharan Africa,Oceania
+SLE,AUT,Austria,2022,18,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,BEL,Belgium,2022,24,60,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,BRA,Brazil,2022,168,258,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,CAN,Canada,2022,37,84,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,CHL,Chile,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,CMR,Cameroon,2022,0,5,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,COL,Colombia,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,CYP,Cyprus,2022,33,745,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,CZE,Czechia,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,FIN,Finland,2022,5,18,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,FRA,France,2022,1325,255,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,GMB,Gambia,2022,92,7,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,GBR,United Kingdom of Great Britain and Northern Ireland,2022,348,338,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,DEU,Germany,2022,619,513,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,GHA,Ghana,2022,88,17,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,GNB,Guinea-Bissau,2022,10,5,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,GRC,Greece,2022,415,475,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,GIN,Guinea,2022,1655,33,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,HUN,Hungary,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,IND,India,2022,0,8,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,IDN,Indonesia,2022,0,5,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,IRL,Ireland,2022,73,85,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,ISR,Israel,2022,5,11,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,ITA,Italy,2022,422,176,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,LBR,Liberia,2022,0,0,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,LBN,Lebanon,2022,0,5,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,MRT,Mauritania,2022,0,199,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,MEX,Mexico,2022,12,97,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,MYS,Malaysia,2022,9,36,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,MAR,Morocco,2022,0,50,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,MLT,Malta,2022,5,26,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,NLD,Netherlands (Kingdom of the),2022,394,104,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,NGA,Nigeria,2022,23,0,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,NOR,Norway,2022,8,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,PAN,Panama,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,POL,Poland,2022,7,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,PRT,Portugal,2022,42,20,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,ROU,Romania,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,ZAF,South Africa,2022,13,7,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,SEN,Senegal,2022,0,6,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,ESP,Spain,2022,37,60,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,SWE,Sweden,2022,63,20,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,CHE,Switzerland,2022,40,22,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,SYR,Syrian Arab Rep.,2022,17,0,0,0,Sierra Leone,Sub-Saharan Africa,Asia
+SLE,TUN,Tunisia,2022,0,131,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,UKR,Ukraine,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Europe
+SLE,USA,United States of America,2022,395,657,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,VEN,Venezuela (Bolivarian Republic of),2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Americas
+SLE,ZMB,Zambia,2022,5,0,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SLE,ZWE,Zimbabwe,2022,0,7,0,0,Sierra Leone,Sub-Saharan Africa,Africa
+SOM,AGO,Angola,2022,271,1731,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,EGY,Egypt,2022,4666,1771,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,ARG,Argentina,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,AUS,Australia,2022,665,144,0,0,Somalia,Sub-Saharan Africa,Oceania
+SOM,AUT,Austria,2022,9347,2254,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,BDI,Burundi,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,BEL,Belgium,2022,2168,1295,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,BGD,Bangladesh,2022,14,19,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,BWA,Botswana,2022,328,0,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,BRA,Brazil,2022,54,366,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,BGR,Bulgaria,2022,40,21,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,CAN,Canada,2022,623,311,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,CAF,Central African Rep.,2022,0,5,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,TCD,Chad,2022,7,0,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,CHN,China,2022,95,0,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,COD,Dem. Rep. of the Congo,2022,15,171,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,COL,Colombia,2022,11,0,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,CRI,Costa Rica,2022,7,7,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,CYP,Cyprus,2022,422,1601,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,CZE,Czechia,2022,26,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,DNK,Denmark,2022,1104,23,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,DJI,Djibouti,2022,13019,97,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,ECU,Ecuador,2022,8,0,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,ETH,Ethiopia,2022,251842,51,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,FIN,Finland,2022,2479,465,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,FRA,France,2022,11566,2628,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,GBR,United Kingdom of Great Britain and Northern Ireland,2022,2357,1247,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,GEO,Georgia,2022,8,8,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,DEU,Germany,2022,23812,5248,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,GHA,Ghana,2022,73,45,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,GRC,Greece,2022,5259,1162,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,GIN,Guinea,2022,6,0,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,HKG,"China, Hong Kong SAR",2022,32,0,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,HRV,Croatia,2022,28,14,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,HUN,Hungary,2022,595,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,ISL,Iceland,2022,131,54,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,CIV,Cote d'Ivoire,2022,5,5,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,IND,India,2022,508,370,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,IDN,Indonesia,2022,1128,179,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,IRL,Ireland,2022,674,1637,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,IRQ,Iraq,2022,6,5,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,ISR,Israel,2022,0,11,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,ITA,Italy,2022,8517,961,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,JOR,Jordan,2022,555,39,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,JPN,Japan,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,KEN,Kenya,2022,279925,8723,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,KWT,Kuwait,2022,180,432,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,LBR,Liberia,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,LBY,Libya,2022,13,901,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,LBN,Lebanon,2022,10,5,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,LSO,Lesotho,2022,0,5,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,LIE,Liechtenstein,2022,25,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,LTU,Lithuania,2022,27,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,LUX,Luxembourg,2022,69,35,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,LVA,Latvia,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,MRT,Mauritania,2022,5,5,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,MEX,Mexico,2022,5,102,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,MYS,Malaysia,2022,2190,843,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,MWI,Malawi,2022,88,81,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,MAR,Morocco,2022,29,22,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,MOZ,Mozambique,2022,177,4251,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,MLT,Malta,2022,1778,63,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,NAM,Namibia,2022,5,5,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,NPL,Nepal,2022,23,8,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,NLD,Netherlands (Kingdom of the),2022,2732,1498,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,NER,Niger,2022,30,36,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,NOR,Norway,2022,2139,34,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,NRU,Nauru,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Oceania
+SOM,NZL,New Zealand,2022,9,0,0,0,Somalia,Sub-Saharan Africa,Oceania
+SOM,PAK,Pakistan,2022,175,26,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,PAN,Panama,2022,0,101,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,PHL,Philippines,2022,34,32,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,PNG,Papua New Guinea,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Oceania
+SOM,POL,Poland,2022,19,5,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,PRT,Portugal,2022,53,9,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,QAT,Qatar,2022,8,0,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,ROU,Romania,2022,444,33,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,ZAF,South Africa,2022,20850,2505,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,RWA,Rwanda,2022,27,9,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,SAU,Saudi Arabia,2022,16,9,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,SOM,Somalia,2022,0,0,2967500,0,Somalia,Sub-Saharan Africa,Africa
+SOM,ESP,Spain,2022,923,190,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,7,16,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,SSD,South Sudan,2022,0,25,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,SDN,Sudan,2022,420,202,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,SVK,Slovakia,2022,34,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,SVN,Slovenia,2022,52,0,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,SWZ,Eswatini,2022,195,392,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,SWE,Sweden,2022,8307,383,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,CHE,Switzerland,2022,4271,205,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,SYR,Syrian Arab Rep.,2022,319,5,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,TZA,United Rep. of Tanzania,2022,162,0,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,THA,Thailand,2022,160,5,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,TGO,Togo,2022,0,5,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,TUN,Tunisia,2022,46,36,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,ARE,United Arab Emirates,2022,20,0,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,UGA,Uganda,2022,51192,10371,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,UKR,Ukraine,2022,89,13,0,0,Somalia,Sub-Saharan Africa,Europe
+SOM,URY,Uruguay,2022,5,0,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,USA,United States of America,2022,1405,922,0,0,Somalia,Sub-Saharan Africa,Americas
+SOM,YEM,Yemen,2022,63040,154,0,0,Somalia,Sub-Saharan Africa,Asia
+SOM,ZMB,Zambia,2022,2537,224,0,0,Somalia,Sub-Saharan Africa,Africa
+SOM,ZWE,Zimbabwe,2022,19,22,0,0,Somalia,Sub-Saharan Africa,Africa
+SSD,EGY,Egypt,2022,21309,3037,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,AUS,Australia,2022,28,32,0,0,South Sudan,Sub-Saharan Africa,Oceania
+SSD,AUT,Austria,2022,6,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,BEL,Belgium,2022,27,30,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,BWA,Botswana,2022,5,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,CAN,Canada,2022,19,17,0,0,South Sudan,Sub-Saharan Africa,Americas
+SSD,CAF,Central African Rep.,2022,2665,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,TCD,Chad,2022,25,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,CMR,Cameroon,2022,5,7,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,COD,Dem. Rep. of the Congo,2022,55829,210,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,ERI,Eritrea,2022,5,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,ETH,Ethiopia,2022,409422,202,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,FIN,Finland,2022,8,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,FRA,France,2022,267,45,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,GBR,United Kingdom of Great Britain and Northern Ireland,2022,125,240,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,DEU,Germany,2022,111,57,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,GHA,Ghana,2022,7,5,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,GRC,Greece,2022,61,14,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,ISL,Iceland,2022,5,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,IND,India,2022,5,105,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,IRL,Ireland,2022,6,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,IRQ,Iraq,2022,0,15,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,ISR,Israel,2022,72,52,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,ITA,Italy,2022,0,65,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,JOR,Jordan,2022,11,7,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,KEN,Kenya,2022,153289,94,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,LBR,Liberia,2022,5,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,LBY,Libya,2022,5,414,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,LBN,Lebanon,2022,35,0,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,LTU,Lithuania,2022,7,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,LUX,Luxembourg,2022,0,5,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,MYS,Malaysia,2022,43,18,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,MWI,Malawi,2022,5,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,MAR,Morocco,2022,48,316,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,MOZ,Mozambique,2022,0,5,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,MLT,Malta,2022,22,20,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,NAM,Namibia,2022,0,5,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,NLD,Netherlands (Kingdom of the),2022,99,15,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,NER,Niger,2022,11,18,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,NOR,Norway,2022,49,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,PRT,Portugal,2022,33,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,RWA,Rwanda,2022,18,5,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,ESP,Spain,2022,5,10,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,SSD,South Sudan,2022,0,0,1474679,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,SDN,Sudan,2022,796831,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,SWE,Sweden,2022,64,0,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,CHE,Switzerland,2022,91,5,0,0,South Sudan,Sub-Saharan Africa,Europe
+SSD,SYR,Syrian Arab Rep.,2022,76,0,0,0,South Sudan,Sub-Saharan Africa,Asia
+SSD,TZA,United Rep. of Tanzania,2022,6,5,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,TUN,Tunisia,2022,6,13,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,UGA,Uganda,2022,854242,28,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,USA,United States of America,2022,56,87,0,0,South Sudan,Sub-Saharan Africa,Americas
+SSD,ZMB,Zambia,2022,5,0,0,0,South Sudan,Sub-Saharan Africa,Africa
+SSD,ZWE,Zimbabwe,2022,8,25,0,0,South Sudan,Sub-Saharan Africa,Africa
+TUN,ALB,Albania,2022,5,0,0,0,Tunisia,Northern Africa,Europe
+TUN,EGY,Egypt,2022,5,0,0,0,Tunisia,Northern Africa,Africa
+TUN,ARG,Argentina,2022,0,5,0,0,Tunisia,Northern Africa,Americas
+TUN,AUS,Australia,2022,7,5,0,0,Tunisia,Northern Africa,Oceania
+TUN,AUT,Austria,2022,18,2478,0,0,Tunisia,Northern Africa,Europe
+TUN,BEL,Belgium,2022,58,175,0,0,Tunisia,Northern Africa,Europe
+TUN,BRA,Brazil,2022,8,200,0,0,Tunisia,Northern Africa,Americas
+TUN,BIH,Bosnia and Herzegovina,2022,0,0,0,0,Tunisia,Northern Africa,Europe
+TUN,BGR,Bulgaria,2022,5,14,0,0,Tunisia,Northern Africa,Europe
+TUN,CAN,Canada,2022,92,148,0,0,Tunisia,Northern Africa,Americas
+TUN,CYP,Cyprus,2022,0,5,0,0,Tunisia,Northern Africa,Asia
+TUN,DNK,Denmark,2022,5,10,0,0,Tunisia,Northern Africa,Europe
+TUN,FIN,Finland,2022,5,10,0,0,Tunisia,Northern Africa,Europe
+TUN,FRA,France,2022,603,223,0,0,Tunisia,Northern Africa,Europe
+TUN,GBR,United Kingdom of Great Britain and Northern Ireland,2022,73,217,0,0,Tunisia,Northern Africa,Europe
+TUN,DEU,Germany,2022,495,1265,0,0,Tunisia,Northern Africa,Europe
+TUN,GRC,Greece,2022,32,5,0,0,Tunisia,Northern Africa,Europe
+TUN,HRV,Croatia,2022,0,9,0,0,Tunisia,Northern Africa,Europe
+TUN,HUN,Hungary,2022,7,0,0,0,Tunisia,Northern Africa,Europe
+TUN,ISL,Iceland,2022,5,0,0,0,Tunisia,Northern Africa,Europe
+TUN,IRL,Ireland,2022,5,54,0,0,Tunisia,Northern Africa,Europe
+TUN,IRQ,Iraq,2022,0,5,0,0,Tunisia,Northern Africa,Asia
+TUN,ITA,Italy,2022,577,1920,0,0,Tunisia,Northern Africa,Europe
+TUN,JOR,Jordan,2022,10,9,0,0,Tunisia,Northern Africa,Asia
+TUN,KOR,Rep. of Korea,2022,0,111,0,0,Tunisia,Northern Africa,Asia
+TUN,LBN,Lebanon,2022,9,0,0,0,Tunisia,Northern Africa,Asia
+TUN,LUX,Luxembourg,2022,11,25,0,0,Tunisia,Northern Africa,Europe
+TUN,MRT,Mauritania,2022,0,5,0,0,Tunisia,Northern Africa,Africa
+TUN,MAR,Morocco,2022,5,5,0,0,Tunisia,Northern Africa,Africa
+TUN,MLT,Malta,2022,13,5,0,0,Tunisia,Northern Africa,Europe
+TUN,NLD,Netherlands (Kingdom of the),2022,90,233,0,0,Tunisia,Northern Africa,Europe
+TUN,PHL,Philippines,2022,0,5,0,0,Tunisia,Northern Africa,Asia
+TUN,POL,Poland,2022,10,5,0,0,Tunisia,Northern Africa,Europe
+TUN,PRT,Portugal,2022,84,0,0,0,Tunisia,Northern Africa,Europe
+TUN,ROU,Romania,2022,7,12,0,0,Tunisia,Northern Africa,Europe
+TUN,SAU,Saudi Arabia,2022,6,0,0,0,Tunisia,Northern Africa,Asia
+TUN,ESP,Spain,2022,92,100,0,0,Tunisia,Northern Africa,Europe
+TUN,SRB,Serbia and Kosovo: S/RES/1244 (1999),2022,0,0,0,0,Tunisia,Northern Africa,Europe
+TUN,SVK,Slovakia,2022,5,0,0,0,Tunisia,Northern Africa,Europe
+TUN,SVN,Slovenia,2022,0,10,0,0,Tunisia,Northern Africa,Europe
+TUN,SWE,Sweden,2022,47,58,0,0,Tunisia,Northern Africa,Europe
+TUN,CHE,Switzerland,2022,187,119,0,0,Tunisia,Northern Africa,Europe
+TUN,SYR,Syrian Arab Rep.,2022,5,5,0,0,Tunisia,Northern Africa,Asia
+TUN,USA,United States of America,2022,105,468,0,0,Tunisia,Northern Africa,Americas
+UGA,AGO,Angola,2022,0,6,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,EGY,Egypt,2022,14,11,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,AUS,Australia,2022,71,85,0,0,Uganda,Sub-Saharan Africa,Oceania
+UGA,AUT,Austria,2022,37,9,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,BDI,Burundi,2022,12,5,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,BEL,Belgium,2022,18,40,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,BHS,Bahamas,2022,0,5,0,0,Uganda,Sub-Saharan Africa,Americas
+UGA,BWA,Botswana,2022,15,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,BRA,Brazil,2022,8,30,0,0,Uganda,Sub-Saharan Africa,Americas
+UGA,CAN,Canada,2022,700,685,0,0,Uganda,Sub-Saharan Africa,Americas
+UGA,CAF,Central African Rep.,2022,12,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,CHN,China,2022,5,101,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,COD,Dem. Rep. of the Congo,2022,27,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,CYP,Cyprus,2022,0,5,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,CZE,Czechia,2022,5,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,DNK,Denmark,2022,71,5,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,ECU,Ecuador,2022,6,0,0,0,Uganda,Sub-Saharan Africa,Americas
+UGA,ETH,Ethiopia,2022,11,5,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,FIN,Finland,2022,40,19,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,FRA,France,2022,224,35,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,GBR,United Kingdom of Great Britain and Northern Ireland,2022,1086,349,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,DEU,Germany,2022,190,397,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,GHA,Ghana,2022,10,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,GRC,Greece,2022,96,44,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,HKG,"China, Hong Kong SAR",2022,5,0,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,HUN,Hungary,2022,8,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,ISL,Iceland,2022,19,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,IND,India,2022,0,38,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,IDN,Indonesia,2022,0,23,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,IRL,Ireland,2022,55,43,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,ISR,Israel,2022,0,261,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,ITA,Italy,2022,5,12,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,JOR,Jordan,2022,5,0,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,JPN,Japan,2022,8,0,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,KEN,Kenya,2022,801,2958,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,KOR,Rep. of Korea,2022,39,74,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,LSO,Lesotho,2022,9,5,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,LUX,Luxembourg,2022,5,5,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,MEX,Mexico,2022,0,46,0,0,Uganda,Sub-Saharan Africa,Americas
+UGA,MYS,Malaysia,2022,6,9,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,MWI,Malawi,2022,0,16,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,MOZ,Mozambique,2022,5,37,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,MLT,Malta,2022,0,5,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,NAM,Namibia,2022,10,8,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,NLD,Netherlands (Kingdom of the),2022,530,235,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,NOR,Norway,2022,92,7,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,NZL,New Zealand,2022,5,16,0,0,Uganda,Sub-Saharan Africa,Oceania
+UGA,PHL,Philippines,2022,5,0,0,0,Uganda,Sub-Saharan Africa,Asia
+UGA,PRT,Portugal,2022,7,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,ROU,Romania,2022,7,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,ZAF,South Africa,2022,381,2237,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,ESP,Spain,2022,15,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,SSD,South Sudan,2022,0,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,SDN,Sudan,2022,5,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,SVK,Slovakia,2022,5,0,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,SWZ,Eswatini,2022,6,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,SWE,Sweden,2022,708,95,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,CHE,Switzerland,2022,69,18,0,0,Uganda,Sub-Saharan Africa,Europe
+UGA,TZA,United Rep. of Tanzania,2022,16,7,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,UGA,Uganda,2022,0,0,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,USA,United States of America,2022,1849,3812,0,0,Uganda,Sub-Saharan Africa,Americas
+UGA,ZMB,Zambia,2022,225,30,0,0,Uganda,Sub-Saharan Africa,Africa
+UGA,ZWE,Zimbabwe,2022,9,0,0,0,Uganda,Sub-Saharan Africa,Africa
