@@ -31,7 +31,7 @@ See `data/PROVENANCE.md` for sources, retrieval date and every transformation.
 |---|---|
 | `migration_corridors.csv` | UN DESA bilateral migrant stock, African origins x world destinations (17,368 rows) |
 | `country_indicators.csv` | World Bank panel: net migration, population, urbanisation, GDP per capita, unemployment (1,836 rows) |
-| `displacement.csv` | UNHCR refugees, asylum seekers and IDPs by origin and country of asylum (1,157 rows) |
+| `displacement.csv` | UNHCR refugees, asylum seekers and IDPs by origin and country of asylum for 2022 (2,416 rows) |
 | `country_meta.csv` | ISO-3166 codes with UN M49 and region labels, the join key throughout (249 rows) |
 
 ## The notebooks

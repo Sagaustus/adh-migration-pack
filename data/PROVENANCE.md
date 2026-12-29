@@ -1,6 +1,7 @@
 # Provenance
 
-Retrieved 2026-08-08 by `colab_pack/fetch_africa_data.py`.
+Retrieved 2026-08-08 by `colab_pack/fetch_africa_data.py`; displacement.csv again on
+2026-12-29, when its country codes were corrected (55 African origins instead of 22).
 
 All sources are open and require no account. Re-running the script
 regenerates every table from scratch.
@@ -27,7 +28,9 @@ regenerates every table from scratch.
   1990-2023, one column per indicator, joined on ISO3 and year.
 - **displacement.csv** — UNHCR API for 2022, each African country of
   origin broken down by country of asylum. Later years are not yet
-  populated for the bilateral breakdown.
+  populated for the bilateral breakdown. UNHCR uses its own country codes;
+  they are matched to ISO3 through its country list, and the totals by
+  origin are checked against UNHCR's.
 - **country_meta.csv** — ISO-3166 with UN M49 codes and region labels,
   used as the join key throughout.
 
